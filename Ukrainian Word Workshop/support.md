@@ -1,4 +1,4 @@
-# Read Ukrainian: Skladolit — Support
+# Read Ukrainian: Syllable Ship — Support
 
 _Also available in: [Українська](support.uk.md)_
 

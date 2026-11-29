@@ -1,10 +1,10 @@
-# Privacy Policy — Read Ukrainian: Skladolit
+# Privacy Policy — Read Ukrainian: Syllable Ship
 
 _Last updated: 24 November 2026_
 
 _Also available in: [Українська](privacy.uk.md)_
 
-Read Ukrainian: Skladolit (in Ukrainian «Читай українською: Складоліт»; shown on the device as «Складоліт» or “Skladolit”) is a game for learning to read Ukrainian on iPhone and iPad. Its interface can be English or Ukrainian; the reading material and all recordings are Ukrainian. The publisher is **Oneekz Productions LLC**.
+Read Ukrainian: Syllable Ship (in Ukrainian «Читай українською: Складоліт»; shown on the device as «Складоліт» or “Syllable Ship”) is a game for learning to read Ukrainian on iPhone and iPad. Its interface can be English or Ukrainian; the reading material and all recordings are Ukrainian. The publisher is **Oneekz Productions LLC**.
 
 **We do not receive personal data from the app. Learning progress is stored locally. There are no online accounts, ads, tracking or in-app purchases.**
 
