@@ -5,7 +5,7 @@ _Also available in: [Українська](support.uk.md)_
 **Oneekz Productions LLC**  
 Write to **oneekz.productions [at] gmail [dot] com** in Ukrainian or English.
 
-The app's interface can be English or Ukrainian. What the child reads (syllable blocks, words, sentences and the story) and all recorded voices are Ukrainian.
+The app's interface can be English or Ukrainian. What the child reads (syllable blocks, words, sentences and the stories) and all recorded voices are Ukrainian.
 
 ## Report a problem
 
@@ -27,7 +27,7 @@ In English, the buttons, instructions and help are English text. Each word pictu
 
 ### Is there English audio?
 
-No. All recordings are Ukrainian: syllables, words, sentences, the story and the guide. In English, the guide's Ukrainian speech is shown as a short English line on screen.
+No. All recordings are Ukrainian: syllables, words, sentences, the stories and the guide. In English, the guide's Ukrainian speech is shown as a short English line on screen.
 
 ### Is there a subscription or purchase?
 
@@ -61,8 +61,8 @@ iPhone and iPad with iOS or iPadOS 16 or later.
 
 In For grown-ups → Privacy and support («Для батьків» → «Конфіденційність і підтримка»). The links open in the browser or the mail app only after a question meant for adults.
 
-### What is the QR code on the Reading screen?
+### What are the QR codes on the Reading screen?
 
-It leads to the author's whole book on Amazon. Scan it with a phone's camera, or tap it or its button in the app: Amazon opens in the browser after a question meant for adults. There are no purchases inside the app.
+Each chapter has one under it. It leads to the author's whole book that the chapter comes from, on Amazon. Scan it with a phone's camera, or tap it or its button in the app: Amazon opens in the browser after a question meant for adults. There are no purchases inside the app.
 
 [Privacy Policy](privacy.md) · © 2026 Oneekz Productions LLC

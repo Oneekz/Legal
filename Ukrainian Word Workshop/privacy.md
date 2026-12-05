@@ -1,6 +1,6 @@
 # Privacy Policy — Read Ukrainian: Syllable Ship
 
-_Last updated: 24 November 2026_
+_Last updated: 5 December 2026_
 
 _Also available in: [Українська](privacy.uk.md)_
 
@@ -46,7 +46,7 @@ Email is handled by the email providers involved in delivery. Sending an email i
 
 This policy and the support page are hosted on GitHub. Opening those pages or an email link uses an external service, subject to that service's own privacy practices. See [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). In the app, these links are in For grown-ups → Privacy and support («Для батьків» → «Конфіденційність і підтримка») and open only after a question meant for adults. They open the English or Ukrainian page, matching the interface language.
 
-The Reading screen («Читалка») also shows a QR code for the author's book on Amazon. The app only draws the code; it sends nothing. Tapping the code or its button opens the Amazon page in the browser, again only after a question meant for adults. Scanning the code with another device, or visiting Amazon, is subject to Amazon's own privacy practices; see [Amazon's privacy notice](https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ). Learning in the app does not require opening any of these pages.
+The Reading screen («Читалка») also shows, under each chapter, a QR code for the author's book it comes from on Amazon. The app only draws the codes; it sends nothing. Tapping a code or its button opens that book's Amazon page in the browser, again only after a question meant for adults. Scanning a code with another device, or visiting Amazon, is subject to Amazon's own privacy practices; see [Amazon's privacy notice](https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ). Learning in the app does not require opening any of these pages.
 
 ## Changes and contact
 
