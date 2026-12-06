@@ -1,13 +1,16 @@
 # Privacy Policy — German Right
 
-**Last updated: 2 December 2026**
+**Last updated: 5 December 2026**
 
 German Right ("the app") is a German course for Ukrainian speakers, developed and published by
 **Oneekz Productions LLC**, based in Magnolia, Texas, USA ("we", "us"). It is available for
-iPhone and iPad on the App Store.
+iPhone and iPad on the App Store and for Android on Google Play. Sections 1–11 describe the
+iPhone app; section 12 lists what is different on Android.
 
 **The short version: the app collects no personal data.** There are no accounts, no sign-up,
-no advertising, no analytics and no tracking of any kind. The app contains no third-party SDK.
+no advertising, no analytics and no tracking of any kind. The iPhone app contains no
+third-party SDK at all; the Android app contains only Google's own Play libraries for purchases
+and ratings, none of which sends us or anyone else data about you (section 12).
 
 ## 1. What stays on your device
 
@@ -113,3 +116,42 @@ the top. Material changes will also be noted in the app's release notes.
 ## 11. Contact
 
 Questions about privacy, or anything else: **oneekz.productions [at] gmail [dot] com**
+
+## 12. The Android app (Google Play)
+
+Everything above applies to the Android app too, with these differences:
+
+- **Storage and backup.** Your learning data is stored on your Android device. Instead of
+  iCloud, Android's own backup may copy it to **your Google account** (Android Auto Backup),
+  so it comes back when you reinstall the app or set up a new phone. That copy is handled by
+  Google under the [Google Privacy Policy](https://policies.google.com/privacy); on current
+  Android versions it is end-to-end encrypted with your screen lock, and we cannot read it or
+  receive it. Downloaded levels and the app's download keys are left out of it. You control it
+  in Android Settings → Google → Backup. There is no in-app iCloud switch on Android. The
+  manual backup file works as on the iPhone, and a backup file made on an iPhone can be
+  restored on Android.
+- **Microphone and speech recognition.** Spoken exercises use Android's speech recogniser in
+  on-device mode only; if the device cannot recognise German offline, the exercise switches to
+  self-check instead of sending audio anywhere. If the offline German speech pack is missing,
+  the app may ask Android to download it; Android does that itself, and no recording is
+  involved. The app does not score pronunciation. Audio is never stored or uploaded, exactly as
+  on the iPhone.
+- **Purchases.** Google Play processes the payment; we never see your name, email address or
+  payment details. To unlock the levels you bought, the app sends our content server at
+  `lang.oneekz.com` the Google Play purchase token, the product identifier and the app's package
+  name. These do not contain your name, email address or Google account. The server checks the
+  token with the Google Play Developer API and then allows the download; it keeps no customer
+  record. Google's handling of the purchase is governed by the
+  [Google Privacy Policy](https://policies.google.com/privacy).
+- **Ratings.** After some time of study the app may show Google Play's own rating dialog. Your
+  rating goes to Google Play, as with any review; the app is not told whether or how you rated.
+- **Notifications.** Study reminders, if you turn them on, are scheduled on the device. During
+  an exam mock the app may show a silent notification with the time left. Neither is a push
+  message, and no server is involved.
+- **Permissions.** Microphone (spoken exercises, optional), notifications (reminders and the
+  exam timer, optional), internet (downloads and purchase checks), vibration (answer feedback)
+  and foreground services (finishing a level download, and playing a unit's audio with the
+  screen off). The app does not use the advertising ID.
+
+You can revoke the microphone or notification permission at any time in Android Settings →
+Apps → German Right → Permissions.

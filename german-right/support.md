@@ -78,4 +78,29 @@ can, a screenshot. Content fixes ship in ordinary updates.
 
 ---
 
+## On Android (Google Play)
+
+The answers above are written for the iPhone. On Android:
+
+- **Bug reports:** include the phone model, the Android version and the app version (profile
+  screen, at the very bottom).
+- **Restoring purchases:** Settings → «Відновити покупки». Purchases are tied to your Google
+  account and come back at no cost on any Android device signed in to it. A purchase made on
+  the iPhone does not carry over to Android, or the other way round: App Store and Google Play
+  purchases are separate.
+- **Moving your progress:** Android's own backup restores it on a new phone signed in to the
+  same Google account. To move between an iPhone and an Android phone, save a backup file in
+  Settings → «Резервна копія» on one and restore it on the other.
+- **Downloads:** an interrupted level download on Android starts again from the beginning
+  rather than resuming; it keeps running with the screen off, with a progress notification.
+- **Speaking exercises:** check Android Settings → Apps → German Right → Permissions →
+  Microphone. Recognition runs only on the device; if the phone has no offline German speech
+  pack, Android may offer to download it, and until then the exercise lets you check yourself.
+- **Refunds** are handled by Google Play, not by us: open
+  [play.google.com/store/account/orderhistory](https://play.google.com/store/account/orderhistory),
+  choose the purchase and request a refund, or see
+  [Google Play's refund help](https://support.google.com/googleplay/answer/2479637).
+
+---
+
 Privacy Policy: [privacy.md](privacy.md) · © 2026 Oneekz Productions LLC
